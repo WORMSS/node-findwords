@@ -1,3 +1,1 @@
-declare function findwords(pattern: string, wordsList?: string): RegExpMatchArray;
-
-export { findwords };
+export declare function findwords(pattern: string, wordsList?: string): RegExpMatchArray;

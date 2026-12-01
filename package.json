@@ -10,14 +10,14 @@
   },
   "types": "./dist/index.d.ts",
   "scripts": {
-    "prepublishOnly": "npm run build:tsup",
-    "build:tsup": "tsup"
+    "prepublishOnly": "npm run build",
+    "build": "tsdown"
   },
   "author": "Colin Richardson <wormssmail@gmail.com> (http://wormss.github.com/)",
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^24.10.1",
-    "tsup": "^8.5.1",
+    "tsdown": "^0.23.7",
     "typescript": "^5.9.3"
   },
   "files": [
