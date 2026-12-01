@@ -1,6 +1,6 @@
 {
   "name": "@wormss/findwords",
-  "version": "2.0.2",
+  "version": "2.1.0",
   "description": "Search all words using regex",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
